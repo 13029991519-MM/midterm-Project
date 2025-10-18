@@ -1,0 +1,17 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+data/
+outputs/
+*.csv
+*.parquet
+*.npy
+*.png
+*.jpg
+*.pdf
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
